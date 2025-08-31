@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Page</title>
+  <link rel="stylesheet" href="style.css">
+  <script src = "ins.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Logo">
+      <span>My Food Shop</span>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+  <main>
+
+<section class="products">
+    <div class="banner">
+  <img src="https://www.southernliving.com/thmb/G7iX74IV4kpYq2pzQrORZyeL9P8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/27737_SupT_spinbottl_008-1c7b541f7a9f473cb064d686546231d7.jpg" alt="Food Banner">
+</div>  
+  
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2017/12/09/08/18/pizza-3007395_1280.jpg" alt="Pizza">
+    <div class="product-info">
+      <h3>Pizza</h3>
+      <p>$12.99</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Pizza', 12.99, -1)">-</button>
+      <span id="Pizza-qty">0</span>
+      <button onclick="changeQuantity('Pizza', 12.99, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/hamburger-1238246_1280.jpg" alt="Burger">
+    <div class="product-info">
+      <h3>Burger</h3>
+      <p>$9.99</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Burger', 9.99, -1)">-</button>
+      <span id="Burger-qty">0</span>
+      <button onclick="changeQuantity('Burger', 9.99, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/salad-1238247_1280.jpg" alt="Salad">
+    <div class="product-info">
+      <h3>Salad</h3>
+      <p>$7.49</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Salad', 7.49, -1)">-</button>
+      <span id="Salad-qty">0</span>
+      <button onclick="changeQuantity('Salad', 7.49, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://t4.ftcdn.net/jpg/01/60/77/63/360_F_160776300_2VfVdDN1wC8JuawVMiMOte0vSOF8xVxp.jpg" alt="Sushi">
+    <div class="product-info">
+      <h3>Sushi</h3>
+      <p>$15.99</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Sushi', 15.99, -1)">-</button>
+      <span id="Sushi-qty">0</span>
+      <button onclick="changeQuantity('Sushi', 15.99, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtGxJQNLQ_tpfDqgGfFpEARarc7qNGTDVEYg&s" alt="Pasta">
+    <div class="product-info">
+      <h3>Pasta</h3>
+      <p>$11.49</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Pasta', 11.49, -1)">-</button>
+      <span id="Pasta-qty">0</span>
+      <button onclick="changeQuantity('Pasta', 11.49, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://www.bostongirlbakes.com/wp-content/uploads/2022/10/Chocolate-Frosted-Donuts-High-Res-68.jpg" alt="Donut">
+    <div class="product-info">
+      <h3>Donut</h3>
+      <p>$2.99</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Donut', 2.99, -1)">-</button>
+      <span id="Donut-qty">0</span>
+      <button onclick="changeQuantity('Donut', 2.99, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2014/10/19/20/59/hamburger-494706_1280.jpg" alt="Sandwich">
+    <div class="product-info">
+      <h3>Sandwich</h3>
+      <p>$6.49</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Sandwich', 6.49, -1)">-</button>
+      <span id="Sandwich-qty">0</span>
+      <button onclick="changeQuantity('Sandwich', 6.49, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://www.recipetineats.com/tachyon/2023/01/Rum-and-raisin-ice-cream-in-cone.jpg" alt="Ice Cream">
+    <div class="product-info">
+      <h3>Ice Cream</h3>
+      <p>$4.99</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Ice Cream', 4.99, -1)">-</button>
+      <span id="IceCream-qty">0</span>
+      <button onclick="changeQuantity('Ice Cream', 4.99, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://www.adventuresofanurse.com/wp-content/uploads/2022/05/Loaded-Fries-720x540.jpg" alt="Fries">
+    <div class="product-info">
+      <h3>Fries</h3>
+      <p>$3.49</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Fries', 3.49, -1)">-</button>
+      <span id="Fries-qty">0</span>
+      <button onclick="changeQuantity('Fries', 3.49, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9o_01EQDnRFjVQSZBwFc3CHG2Vm3Dhw6dhg&s" alt="Steak">
+    <div class="product-info">
+      <h3>Steak</h3>
+      <p>$19.99</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Steak', 19.99, -1)">-</button>
+      <span id="Steak-qty">0</span>
+      <button onclick="changeQuantity('Steak', 19.99, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://www.thecookierookie.com/wp-content/uploads/2024/05/street-tacos-recipe-2.jpg" alt="Tacos">
+    <div class="product-info">
+      <h3>Tacos</h3>
+      <p>$8.99</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Tacos', 8.99, -1)">-</button>
+      <span id="Tacos-qty">0</span>
+      <button onclick="changeQuantity('Tacos', 8.99, 1)">+</button>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://corkframes.com/cdn/shop/articles/Corkframes_Coffee_Guide_520x500_422ebe38-4cfa-42b5-a266-b9bfecabaf30.jpg?v=1734598727" alt="Coffee">
+    <div class="product-info">
+      <h3>Coffee</h3>
+      <p>$2.49</p>
+    </div>
+    <div class="quantity-controls">
+      <button onclick="changeQuantity('Coffee', 2.49, -1)">-</button>
+      <span id="Coffee-qty">0</span>
+      <button onclick="changeQuantity('Coffee', 2.49, 1)">+</button>
+    </div>
+  </div>
+  
+<footer>
+  <div class="footer-container">
+    <div class="footer-logo">
+      <h2>my food shop</h2>
+    </div>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="#">Home</a>
+      <a href="#">Cars</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>📍 123 Street, Cairo, Egypt</p>
+      <p>📞 +20 123 456 7890</p>
+      <p>📧 <a href="mailto:info@cardealer.com">info@cardealer.com</a></p>
+    </div>
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <a href="#"><img class="icon" src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+      <a href="#"><img class="icon" src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+      <a href="#"><img class="icon" src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+     <p>&copy; 2025 My Food Shop — All Rights Reserved</p>
+
+  </div>
+</footer>
+</section>
+    <aside class="cart">
+      <div class="cart-header">🛒 Cart</div>
+      <div class="cart-items">
+        <ul id="cart-items"></ul>
+      </div>
+    <div class="cart-total">
+  <div id="cart-items-count">Items:0</div>
+  <div class="total-line">
+    <span>Total:</span>
+    <span id="cart-total">0.00</span>
+  </div>
+  <button id="clear-cart" type="button">Delete</button>
+
+</div>
+<div class="cart-actions">
+  <button id="checkout-btn" type="button"> checkout ✅ </button>
+</div>
+    </aside>
+  
+<div class="promo-box">
+  <div class="promo-box">
+<div class="promo-box">
+  🎉 عرض خاص: اطلب دلوقتي واحصل على <strong>خصم 20%</strong>!
+</div>
+</div>
+</div>
+  </main>
+
+</body>
+</html>
